@@ -302,7 +302,7 @@
       }
     }
     var u = this._make(m);
-    if (this.inCheck(other(this.turn))) {
+    if (this.inCheck()) {
       s += this.legalMoves().length === 0 ? '#' : '+';
     }
     this._unmake(u);
